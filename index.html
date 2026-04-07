@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Home BN — Furniture & Homeware Brunei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    Delivery wide-nation across Brunei &nbsp;|&nbsp; Homebased Kuala Belait &nbsp;|&nbsp; WhatsApp 24/7 service
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="header-top">
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="site-logo">
+        <img src="logo.png" alt="Digital Home BN" class="logo-img" />
+      </a>
+      <form class="header-search-form" id="header-search-form" role="search" onsubmit="return false;">
+        <input type="search" id="search-input" placeholder="Search" autocomplete="off" />
+        <button type="submit" class="search-submit" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </form>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="category.html?cat=living-room">Living Room</a></li>
+        <li><a href="category.html?cat=bedroom">Bedroom</a></li>
+        <li><a href="category.html?cat=dining-room">Dining Room</a></li>
+        <li><a href="category.html?cat=home-office">Home Office</a></li>
+        <li><a href="category.html?cat=kitchen">Kitchen</a></li>
+        <li><a href="category.html?cat=bathroom">Bathroom</a></li>
+        <li><a href="category.html?cat=kids-room">Kids Room</a></li>
+        <li><a href="category.html?cat=outdoor">Outdoor</a></li>
+        <li><a href="category.html?cat=decor">Decor &amp; Lighting</a></li>
+        <li><a href="category.html?cat=sale" class="sale-link">Sale</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <div class="mobile-nav">
+      <button class="mobile-nav-close" id="mobile-nav-close">✕</button>
+      <ul>
+        <li><a href="category.html?cat=living-room">Living Room</a></li>
+        <li><a href="category.html?cat=bedroom">Bedroom</a></li>
+        <li><a href="category.html?cat=dining-room">Dining Room</a></li>
+        <li><a href="category.html?cat=home-office">Home Office</a></li>
+        <li><a href="category.html?cat=kitchen">Kitchen</a></li>
+        <li><a href="category.html?cat=bathroom">Bathroom</a></li>
+        <li><a href="category.html?cat=kids-room">Kids Room</a></li>
+        <li><a href="category.html?cat=outdoor">Outdoor</a></li>
+        <li><a href="category.html?cat=decor">Decor &amp; Lighting</a></li>
+        <li><a href="category.html?cat=sale" class="sale-link">Sale</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <p>📍 Homebased, Kuala Belait</p>
+        <p>📦 Delivery wide-nation</p>
+        <p>💬 WhatsApp 24/7 — <a href="https://wa.me/6738899856">+673 889 9856</a></p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-scene">
+        <img src="https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1600&q=90" alt="Luxury interior" class="hero-photo">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Digital Home BN — Kuala Belait</p>
+        <h1 class="hero-title">Furnish your<br><em>home, your way</em></h1>
+        <p class="hero-desc">Quality furniture delivered wide-nation. Self-installation friendly, 24/7 WhatsApp support.</p>
+        <div class="hero-actions">
+          <a href="#products" class="hero-link">Shop New In</a>
+          <span class="hero-divider">|</span>
+          <a href="#categories" class="hero-link">Browse Collections</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">New Arrivals</h2>
+        </div>
+        <div class="product-grid">
+
+          <a href="product.html?cat=living-room&si=0&ci=0" class="product-panel">
+            <div class="product-panel-img" style="background-image:url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80')"></div>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-panel-info">
+              <p class="product-panel-name">Arno 3-Seater Sofa</p>
+              <p class="product-panel-material">Linen Weave — Warm Sand</p>
+              <p class="product-panel-price">BND $1,290</p>
+            </div>
+          </a>
+
+          <a href="product.html?cat=bed-frames&ci=0" class="product-panel">
+            <div class="product-panel-img" style="background-image:url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&q=80')"></div>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-panel-info">
+              <p class="product-panel-name">Nora Bed Frame</p>
+              <p class="product-panel-material">Oak Veneer — Queen</p>
+              <p class="product-panel-price">BND $980</p>
+            </div>
+          </a>
+
+          <a href="product.html?cat=dining&ci=0" class="product-panel">
+            <span class="product-badge">New</span>
+            <div class="product-panel-img" style="background-image:url('https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600&q=80')"></div>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-panel-info">
+              <p class="product-panel-name">Kenji Dining Table</p>
+              <p class="product-panel-material">Solid Ash — 6 Seater</p>
+              <p class="product-panel-price">BND $1,650</p>
+            </div>
+          </a>
+
+          <a href="product.html?cat=sale&ci=1" class="product-panel">
+            <span class="product-badge sale-badge">Sale</span>
+            <div class="product-panel-img" style="background-image:url('https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=600&q=80')"></div>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-panel-info">
+              <p class="product-panel-name">Maren Pendant Light</p>
+              <p class="product-panel-material">Brushed Brass</p>
+              <div class="price-row">
+                <p class="product-panel-price sale-price">BND $320</p>
+                <p class="product-panel-price original-price">BND $480</p>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP BY ROOM -->
+    <section class="rooms" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Shop by Room</h2>
+        </div>
+      </div>
+      <div class="rooms-grid rooms-grid-2x2">
+
+        <a href="category.html?cat=living-room" class="room-panel" data-room="Living Room"
+           style="--room-img: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80')">
+          <div class="room-label"><h2>Living Room</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=bedroom" class="room-panel" data-room="Bedroom"
+           style="--room-img: url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900&q=80')">
+          <div class="room-label"><h2>Bedroom</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=dining-room" class="room-panel" data-room="Dining Room"
+           style="--room-img: url('https://images.unsplash.com/photo-1617806118233-18e1de247200?w=900&q=80')">
+          <div class="room-label"><h2>Dining Room</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=home-office" class="room-panel" data-room="Home Office"
+           style="--room-img: url('https://images.unsplash.com/photo-1541558869434-2840d308329a?w=900&q=80')">
+          <div class="room-label"><h2>Home Office</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ROOM STRIP — 3 columns -->
+    <section class="rooms">
+      <div class="rooms-grid rooms-grid-3col">
+
+        <a href="category.html?cat=kitchen" class="room-panel" data-room="Kitchen"
+           style="--room-img: url('https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=900&q=80')">
+          <div class="room-label"><h2>Kitchen</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=bathroom" class="room-panel" data-room="Bathroom"
+           style="--room-img: url('https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=900&q=80')">
+          <div class="room-label"><h2>Bathroom</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=kids-room" class="room-panel" data-room="Kids Room"
+           style="--room-img: url('https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=900&q=80')">
+          <div class="room-label"><h2>Kids Room</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=outdoor" class="room-panel" data-room="Outdoor"
+           style="--room-img: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900&q=80')">
+          <div class="room-label"><h2>Outdoor</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+        <a href="category.html?cat=decor" class="room-panel" data-room="Decor & Lighting"
+           style="--room-img: url('https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=900&q=80')">
+          <div class="room-label"><h2>Decor &amp; Lighting</h2><span class="room-btn">Shop now</span></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner">
+      <div class="promo-inner">
+        <p class="promo-eyebrow">Limited Time</p>
+        <h2>Up to 40% off<br>Selected Items</h2>
+        <p class="promo-desc">Refresh your home without the full price tag.</p>
+        <a href="#" class="btn btn-white">Shop Sale</a>
+      </div>
+    </section>
+
+    <!-- USP STRIP -->
+    <section class="usp-strip">
+      <div class="container">
+        <div class="usp-grid">
+          <div class="usp-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <div>
+              <p class="usp-title">Nationwide Delivery</p>
+              <p class="usp-desc">Wide-nation across all districts</p>
+            </div>
+          </div>
+          <div class="usp-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div>
+              <p class="usp-title">Quality Guaranteed</p>
+              <p class="usp-desc">2-year warranty on all furniture</p>
+            </div>
+          </div>
+          <div class="usp-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <p class="usp-title">Self-Installation Ready</p>
+              <p class="usp-desc">Simple setup, no tools needed</p>
+            </div>
+          </div>
+          <div class="usp-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <p class="usp-title">WhatsApp 24/7</p>
+              <p class="usp-desc">DM or chat anytime</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="newsletter-inner">
+        <h2>Stay in the loop</h2>
+        <p>Get new arrivals, exclusive deals, and design inspiration delivered to your inbox.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-note">No spam, unsubscribe anytime.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-main">Digital Home</span>
+            <span class="logo-sub">.BN</span>
+          </div>
+          <p>Quality furniture delivered wide-nation. Homebased in Kuala Belait, Brunei.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/digitalhome.bn/" target="_blank" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/6738899856" target="_blank" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Chairs</a></li>
+            <li><a href="#">Dining Tables</a></li>
+            <li><a href="#">Bookshelves</a></li>
+            <li><a href="#">Clothing Racks</a></li>
+            <li><a href="#">Office Chairs</a></li>
+            <li><a href="#">Tatami &amp; Lazy</a></li>
+            <li><a href="#" class="sale-link">Sale</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Delivery Information</a></li>
+            <li><a href="#">Self-Installation Guide</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">WhatsApp Us</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <address>
+            Homebased<br>
+            Kuala Belait<br>
+            Brunei Darussalam
+          </address>
+          <p style="margin-top:12px;"><strong>Service:</strong> 24/7 via WhatsApp</p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/6738899856">+673 889 9856</a></p>
+          <p><strong>Instagram:</strong> <a href="https://www.instagram.com/digitalhome.bn/">@digitalhome.bn</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Digital Home BN. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="detail-modal" id="detail-modal" aria-hidden="true">
+    <div class="modal-window">
+      <button class="modal-close" id="modal-close" aria-label="Close detail">✕</button>
+      <p class="modal-label" id="modal-category">Room Inspiration</p>
+      <h3 class="modal-title" id="modal-title">Explore the collection</h3>
+      <p class="modal-copy" id="modal-text">Tap any room inspiration card to read a short design story and find ideas for your home.</p>
+      <a href="https://wa.me/6737166126?text=Hello%20Good%20Home%20BN%2C%20I%20would%20like%20to%20enquire%20about%20your%20inspiration%20room." target="_blank" rel="noreferrer" class="btn btn-primary modal-action">Enquire on WhatsApp</a>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
